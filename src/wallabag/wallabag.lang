@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the wallabag TOS 7 Docker application.
+# File name MUST be: wallabag.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag 是一款为 TerraMaster NAS 打造的开源稍后阅读应用：在 Web 界面保存网页，稍后无干扰地阅读。基于 wallabag 官方 Docker 镜像打包（MIT 许可证），内置 SQLite，单个容器即是完整安装。首次使用时用上游默认账户 wallabag / wallabag 登录并立即修改密码；在修改之前，任何能访问该端口的人都能登录，因此请仅在可信局域网中使用，修改密码前不要暴露到局域网之外。公开注册已禁用。在可信局域网之外使用前，请在 compose 文件中设置唯一的 SYMFONY__ENV__SECRET（否则使用上游默认值）。数据保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。"
+
+[zh-hk]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag 是一款為 TerraMaster NAS 打造的開源稍後閱讀應用：在 Web 介面儲存網頁，稍後無干擾地閱讀。基於 wallabag 官方 Docker 映像打包（MIT 授權），內置 SQLite，單個容器即是完整安裝。首次使用時用上游預設帳戶 wallabag / wallabag 登入並立即修改密碼；在修改之前，任何能存取該連接埠的人都能登入，因此請僅在可信區域網路中使用，修改密碼前不要暴露到區域網路之外。公開註冊已停用。在可信區域網路之外使用前，請在 compose 檔案中設定唯一的 SYMFONY__ENV__SECRET（否則使用上游預設值）。資料保存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。"
+
+[en-us]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag is an open-source read-it-later application for your TerraMaster NAS: save web pages from the web interface and read them later, distraction-free. Packaged from the official wallabag Docker image (MIT license) with embedded SQLite, so a single container is a complete installation. On first use, sign in with the upstream default account wallabag / wallabag and change the password immediately; until it is changed, anyone who can reach the port could sign in, so keep it on a trusted LAN and do not expose it beyond the LAN before changing it. Public registration is disabled. Set a unique SYMFONY__ENV__SECRET in the compose file before any use beyond a trusted LAN (an upstream default applies otherwise). Data is stored in the TOS data folder; back it up with the rest of your NAS data."
+
+[ko-kr]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag는 TerraMaster NAS를 위한 오픈소스 나중에 읽기 앱입니다. 웹 인터페이스에서 웹 페이지를 저장하고 나중에 방해 없이 읽을 수 있습니다. wallabag 공식 Docker 이미지(MIT 라이선스)로 패키징되었으며 SQLite가 내장되어 단일 컨테이너가 완전한 설치입니다. 처음 사용할 때 업스트림 기본 계정 wallabag / wallabag로 로그인하고 비밀번호를 즉시 변경하세요. 변경하기 전까지 포트에 접근할 수 있는 누구나 로그인할 수 있으므로 신뢰할 수 있는 LAN에서만 사용하고 변경 전에는 LAN 밖에 노출하지 마세요. 공개 가입은 비활성화되어 있습니다. 신뢰할 수 있는 LAN 밖에서 사용하기 전에 compose 파일에 고유한 SYMFONY__ENV__SECRET를 설정하세요(그렇지 않으면 업스트림 기본값이 적용됩니다). 데이터는 TOS 데이터 폴더에 저장되며 NAS의 다른 데이터와 함께 백업하세요."
+
+[ja-jp]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag は TerraMaster NAS のためのオープンソースの「あとで読む」アプリです。Web インターフェースで Web ページを保存し、後で集中して読むことができます。wallabag 公式 Docker イメージ（MIT ライセンス）でパッケージ化され、SQLite 内蔵のため単一コンテナで完全なインストールです。初回使用時は上流の既定アカウント wallabag / wallabag でサインインし、直ちにパスワードを変更してください。変更するまではポートに到達できる誰でもサインインできるため、信頼できる LAN 内でのみ使用し、変更前に LAN 外へ公開しないでください。公開登録は無効です。信頼できる LAN の外で使う前に、compose ファイルに固有の SYMFONY__ENV__SECRET を設定してください（未設定の場合は上流の既定値が適用されます）。データは TOS データフォルダに保存されます。NAS の他のデータと一緒にバックアップしてください。"
+
+[de-de]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag ist eine Open-Source-App zum späteren Lesen für Ihr TerraMaster NAS: Speichern Sie Webseiten in der Weboberfläche und lesen Sie sie später ohne Ablenkung. Gepackt aus dem offiziellen wallabag Docker-Image (MIT-Lizenz) mit eingebettetem SQLite, sodass ein einzelner Container eine vollständige Installation ist. Melden Sie sich bei der ersten Verwendung mit dem Standardkonto wallabag / wallabag an und ändern Sie das Passwort sofort; bis dahin kann sich jeder anmelden, der den Port erreicht, also nutzen Sie es nur in einem vertrauenswürdigen LAN und legen Sie es vor der Änderung nicht außerhalb des LAN offen. Die öffentliche Registrierung ist deaktiviert. Setzen Sie vor jeder Nutzung außerhalb eines vertrauenswürdigen LAN ein eindeutiges SYMFONY__ENV__SECRET in der Compose-Datei (sonst gilt ein Standardwert). Die Daten werden im TOS-Datenordner gespeichert; sichern Sie ihn mit den übrigen NAS-Daten."
+
+[fr-fr]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag est une application open source de lecture différée pour votre NAS TerraMaster : enregistrez des pages web depuis l'interface web et lisez-les plus tard, sans distraction. Empaqueté à partir de l'image Docker officielle wallabag (licence MIT) avec SQLite intégré, un seul conteneur constitue une installation complète. Lors de la première utilisation, connectez-vous avec le compte par défaut wallabag / wallabag et changez immédiatement le mot de passe ; tant qu'il n'est pas changé, toute personne pouvant atteindre le port peut se connecter, gardez-le donc sur un réseau local de confiance et ne l'exposez pas au-delà avant le changement. L'inscription publique est désactivée. Définissez un SYMFONY__ENV__SECRET unique dans le fichier compose avant tout usage au-delà d'un réseau local de confiance (une valeur par défaut s'applique sinon). Les données sont stockées dans le dossier de données TOS ; sauvegardez-le avec le reste des données du NAS."
+
+[it-it]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag è un'applicazione open source per leggere più tardi per il tuo NAS TerraMaster: salva pagine web dall'interfaccia web e leggile più tardi senza distrazioni. Pacchettizzato dall'immagine Docker ufficiale wallabag (licenza MIT) con SQLite integrato, un singolo contenitore è un'installazione completa. Al primo utilizzo, accedi con l'account predefinito wallabag / wallabag e cambia subito la password; finché non viene cambiata, chiunque possa raggiungere la porta potrebbe accedere, quindi mantienilo su una LAN affidabile e non esporlo oltre la LAN prima di cambiarla. La registrazione pubblica è disattivata. Imposta un SYMFONY__ENV__SECRET univoco nel file compose prima di qualsiasi uso oltre una LAN affidabile (altrimenti si applica un valore predefinito). I dati sono archiviati nella cartella dati TOS; eseguine il backup con il resto dei dati del NAS."
+
+[es-es]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag es una aplicación de código abierto para leer más tarde en tu NAS TerraMaster: guarda páginas web desde la interfaz web y léelas después sin distracciones. Empaquetado desde la imagen Docker oficial de wallabag (licencia MIT) con SQLite integrado, un solo contenedor es una instalación completa. En el primer uso, inicia sesión con la cuenta predeterminada wallabag / wallabag y cambia la contraseña de inmediato; hasta que se cambie, cualquiera que pueda llegar al puerto podría iniciar sesión, así que mantenlo en una LAN de confianza y no lo expongas fuera de la LAN antes de cambiarla. El registro público está desactivado. Define un SYMFONY__ENV__SECRET único en el archivo compose antes de cualquier uso fuera de una LAN de confianza (en caso contrario se aplica un valor predeterminado). Los datos se guardan en la carpeta de datos de TOS; haz una copia de seguridad junto con el resto de datos del NAS."
+
+[hu-hu]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "A wallabag egy nyílt forráskódú, később olvasásra szolgáló alkalmazás a TerraMaster NAS-hoz: mentse a weboldalakat a webes felületről, és olvassa őket később, zavaró tényezők nélkül. A hivatalos wallabag Docker-képből csomagolva (MIT licenc), beágyazott SQLite-tal, így egyetlen konténer teljes telepítést ad. Első használatkor jelentkezzen be az alapértelmezett wallabag / wallabag fiókkal, és azonnal változtassa meg a jelszót; amíg meg nem változtatja, bárki bejelentkezhet, aki eléri a portot, ezért csak megbízható LAN-on használja, és változtatás előtt ne tegye elérhetővé a LAN-on kívül. A nyilvános regisztráció le van tiltva. Megbízható LAN-on kívüli használat előtt állítson be egyedi SYMFONY__ENV__SECRET értéket a compose fájlban (egyébként alapértelmezett érték érvényes). Az adatok a TOS adatmappában tárolódnak; készítsen róla biztonsági mentést a NAS többi adatával együtt."
+
+[pl-pl]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag to otwartoźródłowa aplikacja do czytania na później dla Twojego NAS TerraMaster: zapisuj strony internetowe w interfejsie webowym i czytaj je później bez rozpraszaczy. Spakowane z oficjalnego obrazu Docker wallabag (licencja MIT) z wbudowanym SQLite, więc jeden kontener to kompletna instalacja. Przy pierwszym użyciu zaloguj się domyślnym kontem wallabag / wallabag i natychmiast zmień hasło; dopóki nie zostanie zmienione, każdy, kto może dotrzeć do portu, może się zalogować, więc używaj tylko w zaufanej sieci LAN i nie wystawiaj poza LAN przed zmianą. Publiczna rejestracja jest wyłączona. Przed użyciem poza zaufaną siecią LAN ustaw unikalny SYMFONY__ENV__SECRET w pliku compose (w przeciwnym razie obowiązuje wartość domyślna). Dane są przechowywane w folderze danych TOS; twórz jego kopię zapasową wraz z pozostałymi danymi NAS."
+
+[tr-tr]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag, TerraMaster NAS'ınız için açık kaynaklı bir daha sonra oku uygulamasıdır: web arayüzünden web sayfalarını kaydedin ve daha sonra dikkat dağıtıcı olmadan okuyun. Resmi wallabag Docker görüntüsünden (MIT lisansı) paketlenmiştir, gömülü SQLite içerir, tek kapsayıcı eksiksiz bir kurulumdur. İlk kullanımda varsayılan wallabag / wallabag hesabıyla oturum açın ve parolayı hemen değiştirin; değiştirilene kadar bağlantı noktasına ulaşabilen herkes oturum açabilir, bu yüzden yalnızca güvenilir bir LAN'da kullanın ve değiştirmeden önce LAN dışına açmayın. Herkese açık kayıt devre dışıdır. Güvenilir bir LAN dışında kullanmadan önce compose dosyasında benzersiz bir SYMFONY__ENV__SECRET ayarlayın (aksi halde varsayılan değer geçerlidir). Veriler TOS veri klasöründe saklanır; NAS verilerinizin geri kalanıyla birlikte yedekleyin."
+
+[ru-ru]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag — открытое приложение «прочитать позже» для вашего NAS TerraMaster: сохраняйте веб-страницы в веб-интерфейсе и читайте их позже без отвлекающих элементов. Упаковано из официального образа Docker wallabag (лицензия MIT) со встроенным SQLite, поэтому один контейнер — это полная установка. При первом использовании войдите с учётной записью по умолчанию wallabag / wallabag и немедленно смените пароль; пока он не изменён, войти сможет любой, кто может достичь порта, поэтому используйте только в доверенной локальной сети и не открывайте доступ за её пределы до смены пароля. Публичная регистрация отключена. Перед использованием за пределами доверенной локальной сети задайте уникальный SYMFONY__ENV__SECRET в файле compose (иначе действует значение по умолчанию). Данные хранятся в папке данных TOS; создавайте её резервную копию вместе с остальными данными NAS."
+
+[pt-pt]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "O wallabag é uma aplicação de código aberto para ler mais tarde no seu NAS TerraMaster: guarde páginas web na interface web e leia-as depois, sem distrações. Empacotado a partir da imagem Docker oficial do wallabag (licença MIT) com SQLite incorporado, um único contentor é uma instalação completa. Na primeira utilização, inicie sessão com a conta predefinida wallabag / wallabag e altere a palavra-passe imediatamente; até ser alterada, qualquer pessoa que consiga alcançar a porta pode iniciar sessão, por isso mantenha-o numa LAN de confiança e não o exponha fora da LAN antes de a alterar. O registo público está desativado. Defina um SYMFONY__ENV__SECRET único no ficheiro compose antes de qualquer utilização fora de uma LAN de confiança (caso contrário aplica-se um valor predefinido). Os dados são guardados na pasta de dados TOS; faça cópia de segurança juntamente com o resto dos dados do NAS."
+
+[cs-cz]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag je open-source aplikace pro čtení na později pro váš NAS TerraMaster: ukládejte webové stránky ve webovém rozhraní a čtěte je později bez rušivých prvků. Zabaleno z oficiálního Docker obrazu wallabag (licence MIT) s vestavěným SQLite, takže jeden kontejner je kompletní instalace. Při prvním použití se přihlaste výchozím účtem wallabag / wallabag a okamžitě změňte heslo; dokud není změněno, může se přihlásit kdokoli, kdo dosáhne na port, proto používejte pouze v důvěryhodné síti LAN a před změnou nevystavujte mimo LAN. Veřejná registrace je zakázána. Před použitím mimo důvěryhodnou síť LAN nastavte v souboru compose jedinečný SYMFONY__ENV__SECRET (jinak platí výchozí hodnota). Data jsou uložena ve složce dat TOS; zálohujte ji spolu se zbytkem dat NAS."
+
+[da-dk]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag er en open source-app til at læse senere på din TerraMaster NAS: gem websider fra webgrænsefladen og læs dem senere uden forstyrrelser. Pakket fra det officielle wallabag Docker-image (MIT-licens) med indbygget SQLite, så en enkelt container er en komplet installation. Ved første brug skal du logge ind med standardkontoen wallabag / wallabag og ændre adgangskoden med det samme; indtil den er ændret, kan enhver, der kan nå porten, logge ind, så brug kun på et betroet LAN og eksponér ikke uden for LAN før ændringen. Offentlig registrering er deaktiveret. Angiv en unik SYMFONY__ENV__SECRET i compose-filen før enhver brug uden for et betroet LAN (ellers gælder en standardværdi). Data gemmes i TOS-datamappen; sikkerhedskopiér den sammen med resten af NAS-dataene."
+
+[nl-nl]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag is een open-source app om later te lezen voor je TerraMaster NAS: sla webpagina's op vanuit de webinterface en lees ze later zonder afleiding. Verpakt vanuit de officiële wallabag Docker-image (MIT-licentie) met ingebouwde SQLite, zodat één container een complete installatie is. Meld je bij het eerste gebruik aan met het standaardaccount wallabag / wallabag en wijzig het wachtwoord onmiddellijk; totdat het is gewijzigd, kan iedereen die de poort kan bereiken zich aanmelden, dus gebruik alleen op een vertrouwd LAN en stel niet bloot buiten het LAN vóór de wijziging. Openbare registratie is uitgeschakeld. Stel een unieke SYMFONY__ENV__SECRET in het compose-bestand in vóór elk gebruik buiten een vertrouwd LAN (anders geldt een standaardwaarde). Gegevens worden opgeslagen in de TOS-gegevensmap; maak er een back-up van samen met de rest van de NAS-gegevens."
+
+[nb-no]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag er en åpen kildekode-app for å lese senere på din TerraMaster NAS: lagre nettsider fra webgrensesnittet og les dem senere uten forstyrrelser. Pakket fra det offisielle wallabag Docker-bildet (MIT-lisens) med innebygd SQLite, slik at én container er en komplett installasjon. Ved første bruk logger du inn med standardkontoen wallabag / wallabag og endrer passordet umiddelbart; inntil det er endret, kan alle som kan nå porten logge inn, så bruk kun på et pålitelig LAN og ikke eksponer utenfor LAN før endringen. Offentlig registrering er deaktivert. Angi en unik SYMFONY__ENV__SECRET i compose-filen før bruk utenfor et pålitelig LAN (ellers gjelder en standardverdi). Data lagres i TOS-datamappen; sikkerhetskopier den sammen med resten av NAS-dataene."
+
+[sv-se]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag är en app med öppen källkod för att läsa senare på din TerraMaster NAS: spara webbsidor från webbgränssnittet och läs dem senare utan störningar. Paketerad från den officiella wallabag Docker-avbildningen (MIT-licens) med inbäddad SQLite, så en enda container är en komplett installation. Vid första användning loggar du in med standardkontot wallabag / wallabag och ändrar lösenordet omedelbart; tills det ändrats kan alla som kan nå porten logga in, så använd endast på ett betrott LAN och exponera inte utanför LAN före ändringen. Offentlig registrering är inaktiverad. Ange en unik SYMFONY__ENV__SECRET i compose-filen före användning utanför ett betrott LAN (annars gäller ett standardvärde). Data lagras i TOS-datamappen; säkerhetskopiera den tillsammans med resten av NAS-data."
+
+[el-gr]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "Το wallabag είναι μια εφαρμογή ανοιχτού κώδικα για ανάγνωση αργότερα στο TerraMaster NAS σας: αποθηκεύστε ιστοσελίδες από τη διεπαφή web και διαβάστε τις αργότερα χωρίς περισπασμούς. Συσκευασμένο από την επίσημη εικόνα Docker wallabag (άδεια MIT) με ενσωματωμένο SQLite, ένα μόνο κοντέινερ είναι πλήρης εγκατάσταση. Κατά την πρώτη χρήση, συνδεθείτε με τον προεπιλεγμένο λογαριασμό wallabag / wallabag και αλλάξτε αμέσως τον κωδικό πρόσβασης· μέχρι να αλλάξει, όποιος μπορεί να φτάσει στη θύρα μπορεί να συνδεθεί, οπότε χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέτετε εκτός LAN πριν την αλλαγή. Η δημόσια εγγραφή είναι απενεργοποιημένη. Ορίστε ένα μοναδικό SYMFONY__ENV__SECRET στο αρχείο compose πριν από οποιαδήποτε χρήση εκτός αξιόπιστου LAN (διαφορετικά ισχύει προεπιλεγμένη τιμή). Τα δεδομένα αποθηκεύονται στον φάκελο δεδομένων TOS· δημιουργήστε αντίγραφο ασφαλείας μαζί με τα υπόλοιπα δεδομένα NAS."
+
+[ro-ro]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag este o aplicație open source pentru citire ulterioară pe NAS-ul TerraMaster: salvați pagini web din interfața web și citiți-le mai târziu fără distrageri. Ambalat din imaginea Docker oficială wallabag (licență MIT) cu SQLite încorporat, un singur container este o instalare completă. La prima utilizare, conectați-vă cu contul implicit wallabag / wallabag și schimbați parola imediat; până la schimbare, oricine poate ajunge la port se poate conecta, deci folosiți doar într-un LAN de încredere și nu expuneți în afara LAN înainte de schimbare. Înregistrarea publică este dezactivată. Setați un SYMFONY__ENV__SECRET unic în fișierul compose înainte de orice utilizare în afara unui LAN de încredere (altfel se aplică o valoare implicită). Datele sunt stocate în folderul de date TOS; faceți o copie de rezervă împreună cu restul datelor NAS."
+
+[th-th]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag คือแอปอ่านภายหลังแบบโอเพนซอร์สสำหรับ TerraMaster NAS ของคุณ: บันทึกหน้าเว็บจากอินเทอร์เฟซเว็บและอ่านภายหลังโดยไม่มีสิ่งรบกวน บรรจุจากอิมเมจ Docker อย่างเป็นทางการของ wallabag (สัญญาอนุญาต MIT) พร้อม SQLite ในตัว คอนเทนเนอร์เดียวจึงเป็นการติดตั้งที่สมบูรณ์ เมื่อใช้ครั้งแรก ให้เข้าสู่ระบบด้วยบัญชีเริ่มต้น wallabag / wallabag และเปลี่ยนรหัสผ่านทันที จนกว่าจะเปลี่ยน ใครก็ตามที่เข้าถึงพอร์ตได้สามารถเข้าสู่ระบบได้ ดังนั้นใช้เฉพาะใน LAN ที่เชื่อถือได้และอย่าเปิดออกนอก LAN ก่อนเปลี่ยน การลงทะเบียนสาธารณะถูกปิดใช้งาน ตั้งค่า SYMFONY__ENV__SECRET ที่ไม่ซ้ำกันในไฟล์ compose ก่อนใช้งานนอก LAN ที่เชื่อถือได้ (มิฉะนั้นจะใช้ค่าเริ่มต้น) ข้อมูลถูกเก็บในโฟลเดอร์ข้อมูล TOS สำรองข้อมูลพร้อมกับข้อมูล NAS ที่เหลือ"
+
+[vi-vn]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag là ứng dụng đọc sau mã nguồn mở cho NAS TerraMaster của bạn: lưu trang web từ giao diện web và đọc sau mà không bị phân tâm. Được đóng gói từ hình ảnh Docker chính thức của wallabag (giấy phép MIT) với SQLite tích hợp, một container duy nhất là bản cài đặt hoàn chỉnh. Khi sử dụng lần đầu, đăng nhập bằng tài khoản mặc định wallabag / wallabag và đổi mật khẩu ngay lập tức; cho đến khi đổi, bất kỳ ai có thể truy cập cổng đều có thể đăng nhập, vì vậy chỉ sử dụng trong LAN đáng tin cậy và không phơi bày ra ngoài LAN trước khi đổi. Đăng ký công khai bị tắt. Đặt SYMFONY__ENV__SECRET duy nhất trong tệp compose trước bất kỳ lần sử dụng nào ngoài LAN đáng tin cậy (nếu không sẽ áp dụng giá trị mặc định). Dữ liệu được lưu trong thư mục dữ liệu TOS; sao lưu cùng với phần còn lại của dữ liệu NAS."
+
+[id-id]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag adalah aplikasi baca-nanti sumber terbuka untuk NAS TerraMaster Anda: simpan halaman web dari antarmuka web dan baca nanti tanpa gangguan. Dikemas dari image Docker resmi wallabag (lisensi MIT) dengan SQLite tertanam, satu kontainer adalah instalasi lengkap. Saat pertama kali digunakan, masuk dengan akun bawaan wallabag / wallabag dan segera ubah kata sandi; sampai diubah, siapa pun yang dapat mencapai port dapat masuk, jadi gunakan hanya di LAN tepercaya dan jangan paparkan ke luar LAN sebelum diubah. Registrasi publik dinonaktifkan. Atur SYMFONY__ENV__SECRET yang unik di berkas compose sebelum penggunaan apa pun di luar LAN tepercaya (jika tidak, nilai bawaan berlaku). Data disimpan di folder data TOS; cadangkan bersama data NAS lainnya."
+
+[ar-sa]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag هو تطبيق مفتوح المصدر للقراءة لاحقًا لجهاز TerraMaster NAS الخاص بك: احفظ صفحات الويب من واجهة الويب واقرأها لاحقًا دون تشتيت. مُعبأ من صورة Docker الرسمية لـ wallabag (رخصة MIT) مع SQLite مدمج، لذا حاوية واحدة هي تثبيت كامل. عند أول استخدام، سجّل الدخول بالحساب الافتراضي wallabag / wallabag وغيّر كلمة المرور فورًا؛ وحتى يتم تغييرها، يمكن لأي شخص يصل إلى المنفذ تسجيل الدخول، لذا استخدمه فقط على شبكة محلية موثوقة ولا تعرّضه خارجها قبل التغيير. التسجيل العام معطّل. عيّن SYMFONY__ENV__SECRET فريدًا في ملف compose قبل أي استخدام خارج شبكة محلية موثوقة (وإلا تُطبق قيمة افتراضية). تُحفظ البيانات في مجلد بيانات TOS؛ انسخه احتياطيًا مع بقية بيانات NAS."
+
+[he-il]
+name = "wallabag"
+auth = "__PUBLISHER__"
+descript = "wallabag היא אפליקציית קריאה-מאוחר בקוד פתוח עבור TerraMaster NAS שלך: שמור דפי אינטרנט מממשק האינטרנט וקרא אותם מאוחר יותר ללא הסחות דעת. ארוז מתמונת ה-Docker הרשמית של wallabag (רישיון MIT) עם SQLite מובנה, כך שמכולה אחת היא התקנה מלאה. בשימוש ראשון, היכנס עם חשבון ברירת המחדל wallabag / wallabag ושנה את הסיסמה מיד; עד לשינוי, כל מי שיכול להגיע לפורט יכול להיכנס, לכן השתמש רק ברשת מקומית מהימנה ואל תחשוף מחוץ לרשת לפני השינוי. הרישום הציבורי מושבת. הגדר SYMFONY__ENV__SECRET ייחודי בקובץ compose לפני כל שימוש מחוץ לרשת מקומית מהימנה (אחרת חל ערך ברירת מחדל). הנתונים נשמרים בתיקיית הנתונים של TOS; גבה אותה עם שאר נתוני ה-NAS."

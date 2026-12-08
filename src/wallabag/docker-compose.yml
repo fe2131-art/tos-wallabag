@@ -1,0 +1,59 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official wallabag image, latest stable release 2.6.19
+    # (the whole read-it-later server is one container,
+    # MIT license; nginx + PHP-FPM inside, port 80).
+    image: wallabag/wallabag:2.6.19
+    container_name: __APP_ID__
+    hostname: wallabag
+    restart: unless-stopped
+    volumes:
+      # Official SQLite layout: /var/www/wallabag/data holds
+      # the embedded SQLite database, and
+      # /var/www/wallabag/web/assets/images holds saved
+      # article images. Both live in subfolders of the TOS
+      # data folder. Back the whole folder up with the rest
+      # of the NAS data.
+      - /Volume1/DockerAppData/__APP_ID__/data/data:/var/www/wallabag/data
+      - /Volume1/DockerAppData/__APP_ID__/data/images:/var/www/wallabag/web/assets/images
+    # Web interface only (port 80 inside the container).
+    ports:
+      - "18130:80"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # Embedded SQLite (the image default driver, stated
+      # explicitly): no external database is needed.
+      - SYMFONY__ENV__DATABASE_DRIVER=pdo_sqlite
+      # Public registration stays disabled (upstream
+      # default, stated explicitly).
+      - SYMFONY__ENV__FOSUSER_REGISTRATION=false
+    # No command: override — the image entrypoint installs
+    # into SQLite on first boot and boots the server as-is.
+    # The installer creates the upstream default account
+    # wallabag / wallabag: sign in on first use and change
+    # the password immediately. Until it is changed, anyone
+    # who can reach the port could sign in, so keep it on a
+    # trusted LAN and do not expose it beyond the LAN
+    # before changing it; the .lang says so in all 26
+    # languages. No SYMFONY__ENV__SECRET is set, so the
+    # upstream default applies: set a unique value here
+    # before any use beyond a trusted LAN (also in the
+    # .lang). Absolute links use the upstream placeholder
+    # domain until SYMFONY__ENV__DOMAIN_NAME is set to the
+    # address users reach this instance at.
+    healthcheck:
+      # The image's own HEALTHCHECK, restated so TOS shows
+      # the same probe (curl is installed in the image;
+      # /api/info answers without authentication).
+      test: ["CMD-SHELL", "curl --fail --silent --show-error --user-agent healthcheck http://localhost/api/info || exit 1"]
+      interval: 60s
+      timeout: 5s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18130
+    protocol: http
